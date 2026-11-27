@@ -112,3 +112,11 @@ a { color: var(--accent-dark); }
   .panel { padding: 18px 16px; }
   .search-box input, .picker select { min-width: 0; width: 100%; margin: 6px 0 0; }
 }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
